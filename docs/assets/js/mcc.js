@@ -1,7 +1,6 @@
 /* ============================================================
    mcc_desk 랜딩 공통 스크립트
    - 모바일 햄버거 내비 토글
-   - "오픈 예정" 알림 모달 (상담/이메일 등 준비중 CTA)
    - 인터랙티브 데모(비전→모션) : 해당 요소가 있을 때만 작동
    ============================================================ */
 (function(){
@@ -24,37 +23,6 @@
       if(e.target.tagName === 'A') setMenu(false);
     });
   }
-
-  /* ---- 오픈 예정 모달 ---- */
-  // 네이티브 dialog: 포커스 이동·복귀와 Esc 닫기는 브라우저가 처리한다
-  var dlg = document.createElement('dialog');
-  dlg.className = 'modal';
-  dlg.setAttribute('aria-labelledby', 'cm-title');
-  dlg.setAttribute('closedby', 'any');
-  dlg.innerHTML =
-    '<div class="mi" aria-hidden="true">✉️</div>' +
-    '<h1 id="cm-title">곧 오픈합니다</h1>' +
-    '<p>상담 및 연락 이메일 채널은 현재 준비 중입니다.<br>오픈 시 이곳에서 안내해 드리겠습니다.</p>' +
-    '<form method="dialog"><button class="mbtn" autofocus>확인</button></form>';
-  document.body.appendChild(dlg);
-
-  // closedby 미지원 브라우저: 바깥을 눌렀다 떼면 닫기
-  if(!('closedBy' in HTMLDialogElement.prototype)){
-    var outside = function(e){
-      var r = dlg.getBoundingClientRect();
-      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-    };
-    var pressedOutside = false;
-    dlg.addEventListener('pointerdown', function(e){ pressedOutside = outside(e); });
-    dlg.addEventListener('pointerup', function(e){ if(pressedOutside && outside(e)) dlg.close(); });
-  }
-
-  // data-coming 속성이 있는 CTA 만 모달 표시
-  document.addEventListener('click', function(e){
-    if(!e.target.closest('[data-coming]')) return;
-    e.preventDefault();
-    if(!dlg.open) dlg.showModal();
-  });
 
   /* ---- 비전→모션 드래그 데모 (존재할 때만) ---- */
   var vp = document.getElementById('vp');
