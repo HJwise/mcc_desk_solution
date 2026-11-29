@@ -11,58 +11,49 @@
   var toggle = document.querySelector('.nav-toggle');
   var links  = document.querySelector('.nav-links');
   if(toggle && links){
+    var setMenu = function(open){
+      links.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    };
+    setMenu(false);
     toggle.addEventListener('click', function(){
-      links.classList.toggle('open');
+      setMenu(!links.classList.contains('open'));
     });
     // 링크 클릭 시 메뉴 닫기(모바일)
     links.addEventListener('click', function(e){
-      if(e.target.tagName === 'A') links.classList.remove('open');
+      if(e.target.tagName === 'A') setMenu(false);
     });
   }
 
   /* ---- 오픈 예정 모달 ---- */
-  // 모달 DOM이 없으면 생성
-  var ov = document.getElementById('comingModal');
-  if(!ov){
-    ov = document.createElement('div');
-    ov.id = 'comingModal';
-    ov.className = 'modal-ov';
-    ov.innerHTML =
-      '<div class="modal" role="dialog" aria-modal="true" aria-labelledby="cm-title">' +
-        '<div class="mi">✉️</div>' +
-        '<h3 id="cm-title">곧 오픈합니다</h3>' +
-        '<p>상담 및 연락 이메일 채널은 현재 준비 중입니다.<br>오픈 시 이곳에서 안내해 드리겠습니다.</p>' +
-        '<button class="mbtn" type="button" data-close>확인</button>' +
-      '</div>';
-    document.body.appendChild(ov);
-  }
-  function openModal(){ ov.classList.add('open'); }
-  function closeModal(){ ov.classList.remove('open'); }
+  // 네이티브 dialog: 포커스 이동·복귀와 Esc 닫기는 브라우저가 처리한다
+  var dlg = document.createElement('dialog');
+  dlg.className = 'modal';
+  dlg.setAttribute('aria-labelledby', 'cm-title');
+  dlg.setAttribute('closedby', 'any');
+  dlg.innerHTML =
+    '<div class="mi" aria-hidden="true">✉️</div>' +
+    '<h1 id="cm-title">곧 오픈합니다</h1>' +
+    '<p>상담 및 연락 이메일 채널은 현재 준비 중입니다.<br>오픈 시 이곳에서 안내해 드리겠습니다.</p>' +
+    '<form method="dialog"><button class="mbtn" autofocus>확인</button></form>';
+  document.body.appendChild(dlg);
 
-  // 오버레이/확인 버튼 클릭 시 닫기
-  ov.addEventListener('click', function(e){
-    if(e.target === ov || e.target.hasAttribute('data-close')) closeModal();
-  });
-  document.addEventListener('keydown', function(e){
-    if(e.key === 'Escape') closeModal();
-  });
-
-  // data-coming 속성 또는 상담/문의/이메일/download CTA를 가로채 모달 표시
-  function isComing(el){
-    if(el.hasAttribute('data-coming')) return true;
-    var t = (el.textContent || '').trim();
-    return /상담|문의|이메일|연락|다운로드|등록|신청|시작하기/.test(t);
+  // closedby 미지원 브라우저: 바깥을 눌렀다 떼면 닫기
+  if(!('closedBy' in HTMLDialogElement.prototype)){
+    var outside = function(e){
+      var r = dlg.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    var pressedOutside = false;
+    dlg.addEventListener('pointerdown', function(e){ pressedOutside = outside(e); });
+    dlg.addEventListener('pointerup', function(e){ if(pressedOutside && outside(e)) dlg.close(); });
   }
+
+  // data-coming 속성이 있는 CTA 만 모달 표시
   document.addEventListener('click', function(e){
-    var a = e.target.closest('a.btn, a.cta-mini, button.btn');
-    if(!a) return;
-    // 내부 앵커(#..)나 다른 페이지(.html)로의 실제 이동은 허용, 단 '#' 빈 링크·data-coming은 모달
-    var href = a.getAttribute('href') || '';
-    var internalNav = href.endsWith('.html') || (href.startsWith('#') && href.length > 1);
-    if(a.hasAttribute('data-coming') || (!internalNav && isComing(a))){
-      e.preventDefault();
-      openModal();
-    }
+    if(!e.target.closest('[data-coming]')) return;
+    e.preventDefault();
+    if(!dlg.open) dlg.showModal();
   });
 
   /* ---- 비전→모션 드래그 데모 (존재할 때만) ---- */
