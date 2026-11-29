@@ -11,6 +11,10 @@
 - 발행 URL: https://hjwise.github.io/mcc_desk_solution/
 - 발행 방식: **GitHub Pages** (Source: `main` 브랜치 / `/docs` 폴더, 정적 HTML)
 
+## 도입 문의
+
+에이치제이와이즈 (HJwise) — hongjinwise@gmail.com
+
 ## 채널 사이트
 
 | 채널 | URL |
@@ -26,11 +30,11 @@
 ```
 docs/
 ├── .nojekyll              # Jekyll 비활성화 (순수 정적 서빙)
-├── index.html            # 랜딩 (철학 소개 + 채널 라우팅)
+├── index.html             # 첫 화면 (장비, 런타임 HMI, 비전, 소프트웨어, 사양, 채널, 문의)
 └── assets/
-    ├── css/mcc.css       # 통합 스타일 (골드×블루 · 산맥/호수/노을 컨셉)
-    ├── js/mcc.js         # 공통 스크립트 (햄버거 nav + 오픈예정 모달 + 데모)
-    └── img/              # 이미지·SVG 자산
+    ├── css/mcc2.css       # 공통 디자인 v2 (원본: 루트 저장소 design_system)
+    ├── js/mcc.js, mcc2.js # 공통 스크립트
+    └── img/               # 장비 렌더링, HMI 화면 구성 예시
 ```
 
 ## 로컬 미리보기
