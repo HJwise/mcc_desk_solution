@@ -30,10 +30,14 @@
 ```
 docs/
 ├── .nojekyll              # Jekyll 비활성화 (순수 정적 서빙)
-├── index.html             # 첫 화면 (장비, 런타임 HMI, 비전, 소프트웨어, 사양, 채널, 문의)
+├── index.html             # 첫 화면 (공정팩 구성, 소프트웨어, 비전, 적용 예, 장비, 사양, 문의, 채널)
+├── software.html          # 소프트웨어 소개 (Desk Solution Maker, Sim Desk Studio)
 └── assets/
     ├── css/mcc2.css       # 공통 디자인 v2 (원본: 루트 저장소 design_system)
+    ├── css/pack.css       # 공정팩·소프트웨어 페이지 전용 스타일
     ├── js/mcc.js, mcc2.js # 공통 스크립트
+    ├── js/pack.js         # 문의 양식 복사
+    ├── files/             # 브로셔 PDF
     └── img/               # 장비 렌더링, HMI 화면 구성 예시
 ```
 
