@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="머신비전, 3축 모션, 런타임 HMI를 한 책상에 통합하는 산업용 데스크톱 자동화 플랫폼 mcc_desk. 서비스·상품 준비 중.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%2335a2ff'/%3E%3Cpath d='M8 24V9l8 9 8-9v15' fill='none' stroke='%23060b12' stroke-width='3'/%3E%3C/svg%3E">
-<title>mcc_desk — 비전·모션 데스크톱 자동화 플랫폼 | HJwise</title>
+<meta name="description" content="자동화 장비 제작에 필요한 제어 부품 5종과 소프트웨어를 한 팩에. 공정팩과 탁상형 장비 mcc_desk 소개. 서비스·상품 준비 중.">
+<link rel="icon" href="assets/img/mcc-favicon.svg" type="image/svg+xml">
+<title>공정팩 — 제어 부품과 소프트웨어를 한 팩에 | mcc_desk</title>
 <link rel="stylesheet" href="assets/css/mcc2.css">
+<link rel="stylesheet" href="assets/css/pack.css">
 </head>
 <body>
 <p class="notice">🚧 서비스·상품 준비 중입니다. 오픈 시 스펙 및 서비스 내용은 변경될 수 있습니다. 아래 수치·사양은 모두 예시입니다.</p>
@@ -14,8 +15,7 @@
   <a class="brand" href="#top">MCC_DESK</a>
   <button class="nav-toggle" type="button" aria-label="메뉴"><span></span><span></span><span></span></button>
   <div class="nav-links">
-    <a href="#machine">장비</a><a href="#hmi">런타임 HMI</a><a href="#vision">비전</a><a href="#software">소프트웨어</a>
-    <a href="#spec">사양</a><a href="#why">이야기</a><a href="#together">함께하기</a>
+    <a href="#pack">구성</a><a href="#software">소프트웨어</a><a href="#vision">비전</a><a href="#cases">적용 예</a><a href="#machine">장비</a><a href="#spec">사양</a><a href="#together">함께하기</a>
   </div>
   <a class="cta-mini" href="#contact">도입 문의</a>
 </div></nav>
@@ -24,34 +24,100 @@
 <header class="hero" id="top">
   <div class="hero-stage">
     <div class="hero-art">
-      <img src="assets/img/mcc_desk.jpg" alt="알루미늄 프레임에 비전 카메라, 리니어 축, 터치 패널을 갖춘 mcc_desk 렌더링">
-      <svg viewBox="0 0 1039 1024" aria-hidden="true">
-        <g class="lock">
-          <path d="M282 435v-30h30M416 405h30v30M446 575v30h-30M312 605h-30v-30"/>
-          <line x1="364" y1="478" x2="364" y2="532"/><line x1="337" y1="505" x2="391" y2="505"/>
-        </g>
-      </svg>
+      <img src="assets/img/mcc_desk.jpg" alt="공정팩 적용 예인 탁상형 자동화 장비 mcc_desk 렌더링">
     </div>
     <div class="wrap copy">
-      <h1>보는 대로 판단하고,<br>판단한 대로 움직인다</h1>
-      <p class="lead">머신비전, 3축 모션, 운전 소프트웨어를 한 책상에 통합하는 산업용 데스크톱 자동화 플랫폼.</p>
-      <div class="actions"><a class="btn main" href="#machine">장비 구조 보기</a><a class="btn line" href="#hmi">런타임 HMI 보기</a></div>
+      <p class="eyebrow">공정팩 · AUTOMATION PROCESS PACK</p>
+      <h1>제어 부품과 소프트웨어를 한 팩에</h1>
+      <p class="lead">자동화 장비 제작에 필요한 조작 화면, 입출력 제어, 모터 구동과 코딩 없이 만드는 작업 순서를 하나의 구성으로 공급합니다.</p>
+      <div class="actions"><a class="btn main" href="software.html">소프트웨어 소개</a><a class="btn line" href="assets/files/process_pack_brochure.pdf" download="공정팩_브로셔.pdf">브로셔 PDF (4MB)</a></div>
     </div>
   </div>
   <div class="wrap">
-    <ul class="specbar" aria-label="주요 예시 사양">
-      <li><b>400×300×150</b><span>작업 영역 mm (예시)</span></li>
-      <li><b>±0.02 mm</b><span>이송 정밀도 (예시, 조건부)</span></li>
-      <li><b>40 / 40</b><span>디지털 입력 / 출력 점 (예시)</span></li>
-      <li><b>3 → 5축</b><span>2축 로터리 테이블 확장 (예시)</span></li>
+    <ul class="specbar five" aria-label="공정팩 부품 5종">
+      <li><b>터치패널</b><span>현장 조작 화면</span></li>
+      <li><b>현장용 컴퓨터</b><span>작업 실행</span></li>
+      <li><b>입출력 제어기</b><span>센서·실린더</span></li>
+      <li><b>모터 드라이버</b><span>속도·이동량</span></li>
+      <li><b>스텝서보 모터</b><span>위치 이동</span></li>
     </ul>
   </div>
 </header>
 
+<section id="pack" class="light">
+  <div class="wrap">
+    <h2>공정팩의 핵심 부품 5종</h2>
+    <p class="lead">현장 조작부터 모터 구동까지, 공정이 달라져도 다시 쓰는 다섯 가지 부품입니다.</p>
+    <img class="wide" src="assets/img/parts.jpg" alt="터치패널, 입출력 제어기, 모터 드라이버, 미니 PC, 모터 구성 예시" width="769" height="245">
+    <p class="caption">구성 예시 (AI 생성 이미지)</p>
+    <div class="table-scroll"><table>
+      <tr><th scope="row">터치패널</th><td>10.1인치 기본형 또는 현장 맞춤형 조작 화면</td></tr>
+      <tr><th scope="row">현장용 컴퓨터</th><td>미니 PC 또는 리눅스 컴퓨터에서 작업 실행</td></tr>
+      <tr><th scope="row">입출력 제어기</th><td>센서 상태 확인과 실린더 동작 제어</td></tr>
+      <tr><th scope="row">모터 드라이버</th><td>모터의 회전 속도와 이동량 제어</td></tr>
+      <tr><th scope="row">스텝서보 모터</th><td>공구와 작업대를 지정한 위치로 이동</td></tr>
+    </table></div>
+    <ol class="topo" aria-label="연결 순서">
+      <li><b>상위 설비</b><span>PLC · MES</span></li>
+      <li><b>컴퓨터 · 터치패널</b><span>작업 실행과 조작</span></li>
+      <li><b>입출력 제어기</b><span>센서 · 실린더 · 공구</span></li>
+      <li><b>모터 드라이버</b><span>구동</span></li>
+      <li><b>스텝서보 모터</b><span>이동</span></li>
+    </ol>
+    <p class="caption">상위 설비와는 이더넷 또는 입출력 신호(I/O)로 작업 지시와 완료를 주고받습니다.</p>
+  </div>
+</section>
+
+<section id="software">
+  <div class="wrap">
+    <h2>코딩 없이 만드는<br>작업 순서와 조작 화면</h2>
+    <p class="lead">블록으로 작업 순서를 만들고, 조작 화면을 그린 뒤, 장비를 제작하기 전에 가상 장비로 시험합니다.</p>
+    <div class="cases three">
+      <article><img src="assets/img/sw-workflow.png" alt="블록을 선으로 연결한 작업 순서 편집 화면" width="1600" height="842"><h3>작업 순서 작성</h3><p>센서, 실린더, 모터 동작을 블록으로 연결합니다.</p></article>
+      <article><img src="assets/img/sw-overlay.png" alt="버튼과 수치창을 배치하는 조작 화면 편집기" width="1600" height="842"><h3>조작 화면 편집</h3><p>버튼, 표시등, 수치창을 배치하고 장비 신호에 연결합니다.</p></article>
+      <article><img src="assets/img/sim-run.png" alt="3D 가상 장비와 축 상태 화면" width="1440" height="920"><h3>가상 장비 시험</h3><p>실물이 없어도 같은 작업 순서를 돌려 봅니다.</p></article>
+    </div>
+    <p class="caption">개발 중인 화면입니다.</p>
+    <div class="actions"><a class="btn main" href="software.html">소프트웨어 자세히 보기</a></div>
+  </div>
+</section>
+
+<section id="vision" class="light">
+  <div class="wrap vision">
+    <div>
+      <h2>비전 결과가 곧 모션 좌표</h2>
+      <p class="lead">비전 소프트웨어 EMVision으로 위치 보정, 외관 검사, 치수 계측을 합니다.</p>
+      <ol class="pipe">
+        <li><b>촬상</b><span>카메라로 작업물을 확인</span></li>
+        <li><b>측정</b><span>패턴, 위치, 각도 산출</span></li>
+        <li><b>변환</b><span>모션 좌표로 환산</span></li>
+        <li><b>실행</b><span>보정한 위치에서 작업</span></li>
+      </ol>
+    </div>
+    <figure>
+      <img class="screen" src="assets/img/emvision.png" alt="EMVision 계측 화면: 사각형 위치와 원 지름을 측정하고 OK로 판정" width="1388" height="886" loading="lazy">
+      <figcaption class="caption">EMVision 계측 화면 (예제 이미지, 수치는 예시) · 비전 협력 Noeul Soft</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="wrap">
+    <h2>같은 제어 구성으로 서로 다른 작업</h2>
+    <p class="lead">공정에 맞는 도구와 작업 경로를 고르고 검사 기준을 정합니다.</p>
+    <div class="cases three photo">
+      <article><img src="assets/img/case-screw.jpg" alt="은색 알루미늄 장비가 전동 드라이버로 케이스에 나사를 체결하는 예시" width="369" height="267" loading="lazy"><h3>나사 체결</h3><ul class="ticks"><li>케이스 네 모서리 위치를 등록하고 순서대로 체결</li><li>나사 머리 4개를 확인하고 누락 위치를 화면에 표시</li></ul></article>
+      <article><img src="assets/img/case-grease.jpg" alt="은색 알루미늄 장비가 원형 홈에 그리스를 도포하는 예시" width="369" height="266" loading="lazy"><h3>그리스 도포</h3><ul class="ticks"><li>도포 경로와 도포량을 정하고 노즐을 이동</li><li>도포 경로를 촬영해 끊긴 구간을 확인</li></ul></article>
+      <article><img src="assets/img/case-vision.jpg" alt="비전 카메라가 케이스 모서리의 나사를 확인하는 예시" width="332" height="240" loading="lazy"><h3>자동 검사</h3><ul class="ticks"><li>케이스 위치를 찾아 검사 영역을 맞춤</li><li>모서리의 나사 누락을 확인</li></ul></article>
+    </div>
+    <p class="caption">장비 이미지는 AI 생성 예시입니다. 검출 가능 여부는 부품 소재와 조명에 따라 달라 샘플로 먼저 확인합니다.</p>
+  </div>
+</section>
+
 <section id="machine">
   <div class="wrap">
-    <h2>공정에 필요한 것을 한 몸에</h2>
-    <p class="lead">부위를 고르면 확대합니다. 솔루션이 비어 있는 3축 데스크에 공구와 작업을 더해 완성합니다.</p>
+    <h2>공정팩을 적용한 장비, mcc_desk</h2>
+    <p class="lead">공정팩으로 만든 탁상형 장비의 예입니다. 부위를 고르면 확대합니다.</p>
     <div class="anatomy">
       <div>
         <div class="viewer"><div class="zoom">
@@ -80,77 +146,6 @@
   </div>
 </section>
 
-<section id="hmi" class="hmi">
-  <div class="wrap">
-    <h2>화면을 현장에서 그리고,<br>바로 운전한다</h2>
-    <p class="lead">런타임 작화 HMI. 프로그램을 다시 만들지 않고 운전 화면을 편집하고, 저장한 그 화면으로 설비를 조작합니다.</p>
-    <div class="mode" role="group" aria-label="화면 모드">
-      <button type="button" aria-pressed="true" data-mode="edit">1. 편집</button>
-      <button type="button" aria-pressed="false" data-mode="run">2. 운전</button>
-    </div>
-    <figure class="device">
-      <img data-screen="edit" src="assets/img/hmi-edit.svg" alt="HMI 편집 화면: 왼쪽 요소 팔레트, 가운데 작화 영역, 오른쪽에서 선택한 수치 표시 요소에 데이터를 연결" width="1280" height="800">
-      <img data-screen="run" src="assets/img/hmi-run.svg" alt="HMI 운전 화면: 생산 수량, 사이클 타임, 작업 위치, 작업 순서, 시작과 정지 버튼" width="1280" height="800" hidden>
-    </figure>
-    <p class="caption">화면 구성 예시입니다. 수치는 예시이며 실제 제품 화면과 다를 수 있습니다.</p>
-    <ul class="core">
-      <li><h3>끌어 놓는 작화</h3><p>기본, 데이터, 조작, 비전의 네 묶음 24종 요소를 배치합니다. 여러 요소를 골라 정렬, 크기·간격 맞춤, 실행 취소를 합니다.</p></li>
-      <li><h3>설비 신호 연결</h3><p>버튼, 상태 표시, 수치 표시를 설비 기능과 입출력에 연결합니다. 다른 요소의 연결은 개발 중입니다.</p></li>
-      <li><h3>편집과 운전의 분리</h3><p>편집은 관리자 인증 후에만 들어갑니다. 운전 화면에서는 배치가 바뀌지 않습니다.</p></li>
-      <li><h3>화면 구성 재사용</h3><p>화면을 파일로 저장하고 메뉴에 등록해 전환합니다. 한국어·영어와 밝은·어두운 테마를 지원합니다.</p></li>
-    </ul>
-    <h3 class="rules-title">읽기 쉬운 운전 화면의 기준</h3>
-    <ol class="rules">
-      <li><b>색은 상태에만</b><span>평상시는 무채색, 눈에 띄는 색은 정상·진행·주의·정지를 알릴 때 씁니다.</span></li>
-      <li><b>중요한 것을 크게</b><span>지금 판단할 수치와 상태를 먼저, 상세는 다음 화면에 둡니다.</span></li>
-      <li><b>같은 자리, 같은 기능</b><span>상태는 위, 이동은 왼쪽, 조작은 아래에 고정합니다.</span></li>
-    </ol>
-  </div>
-</section>
-
-<section id="vision" class="light">
-  <div class="wrap vision">
-    <div>
-      <h2>비전 결과가 곧 모션 좌표</h2>
-      <p class="lead">비전 소프트웨어 EMVision으로 위치 보정, 외관 검사, 치수 계측을 합니다.</p>
-      <ol class="pipe">
-        <li><b>촬상</b><span>카메라로 작업물을 확인</span></li>
-        <li><b>측정</b><span>패턴, 위치, 각도 산출</span></li>
-        <li><b>변환</b><span>모션 좌표로 환산</span></li>
-        <li><b>실행</b><span>보정한 위치에서 작업</span></li>
-      </ol>
-    </div>
-    <figure>
-      <img class="screen" src="assets/img/hmi-vision.svg" alt="비전 검사 화면: 기판의 네 구멍 위치 검출, 판정 OK, 측정값과 처리 순서" width="1280" height="800" loading="lazy">
-      <figcaption class="caption">비전 검사 화면 구성 예시 (수치는 예시)</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section id="software">
-  <div class="wrap">
-    <h2>만들고, 시험하고, 운전한다</h2>
-    <p class="lead">장비가 없는 자리에서는 가상 장비로 먼저 돌려 봅니다.</p>
-    <div class="tabs" role="tablist" aria-label="소프트웨어 화면">
-      <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">작업 흐름</button>
-      <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">모션 티칭</button>
-      <button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">가상 장비</button>
-    </div>
-    <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
-      <img src="assets/img/hmi-flow.svg" alt="노드를 연결한 작업 흐름 화면 예시" width="1280" height="800">
-      <ul><li><b>노드로 연결</b>시작, 조건, 반복, 출력, 티칭 이동을 선으로 잇습니다.</li><li><b>단계 실행</b>한 단계씩 실행하며 확인합니다.</li><li><b>상태</b>흐름 편집과 실행은 가상 장비에서 확인했습니다. 그림은 구성 예시입니다.</li></ul>
-    </div>
-    <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
-      <img src="assets/img/hmi-motion.svg" alt="세 축 위치, 조그 버튼, 티칭 포인트 표 화면 예시" width="1280" height="800">
-      <ul><li><b>축 상태</b>서보, 원점, 현재 위치를 함께 봅니다.</li><li><b>포인트 표</b>이동 순서와 속도를 저장합니다.</li><li><b>상태</b>실제 축 동작 검증 전입니다. 그림은 구성 예시입니다.</li></ul>
-    </div>
-    <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
-      <img src="assets/img/hmi-sim.svg" alt="3D 가상 장비와 축, 입출력, 체결 순서 화면 예시" width="1280" height="800">
-      <ul><li><b>같은 통신 방식</b>운전 프로그램이 실제 장비처럼 TCP로 접속합니다.</li><li><b>3D 화면</b>브라우저에서 축 움직임과 입출력을 확인합니다.</li><li><b>한계</b>정밀도와 힘은 가상 장비로 확인할 수 없습니다.</li></ul>
-    </div>
-  </div>
-</section>
-
 <section id="spec" class="light">
   <div class="wrap">
     <h2>예시 사양</h2>
@@ -167,6 +162,46 @@
   </div>
 </section>
 
+<section id="contact" class="light">
+  <div class="wrap">
+    <h2>자동화할 작업을 알려 주세요</h2>
+    <p class="lead">아래 양식으로 이메일을 보내 주시면 내용을 확인한 뒤, 시험 프로그램을 담당자가 직접 전달합니다.</p>
+    <ol class="steps">
+      <li><b>문의 이메일</b><span>작업 정보와 사진 전달</span></li>
+      <li><b>자료 확인</b><span>적용 조건 검토</span></li>
+      <li><b>시험 프로그램</b><span>담당자가 직접 전달</span></li>
+      <li><b>결과 협의</b><span>구성과 사양 제안</span></li>
+    </ol>
+    <div class="ask">
+      <ol>
+        <li><b>작업 대상</b><span>부품 사진 또는 도면, 작업 위치와 수량</span></li>
+        <li><b>작업 방식</b><span>현재 작업 순서, 필요한 공구, 제품 한 개당 목표 작업 시간</span></li>
+        <li><b>검사 기준</b><span>정상·불량 샘플, 확인할 치수와 허용 범위</span></li>
+      </ol>
+      <div class="mailform">
+        <dl><dt>받는 사람</dt><dd>hongjinwise@gmail.com</dd><dt>제목</dt><dd>[공정팩 문의] 회사명 / 작업명</dd></dl>
+        <pre id="form">회사·담당자:
+연락처:
+1. 작업 대상(부품·위치·수량):
+2. 작업 방식(순서·공구·목표 시간):
+3. 검사 기준(치수·허용 범위):
+4. 현재 설비·통신:
+5. 시험할 PC(Windows 버전):
+6. 시험 희망(작업 순서/조작 화면/가상 장비):
+7. 희망 시기(시험/도입):
+8. 예상 예산(선택):
+9. 비밀유지 계약 필요 여부:
+첨부: 부품 사진 또는 도면</pre>
+        <div class="actions"><a class="btn main" href="mailto:hongjinwise@gmail.com?subject=%5B%EA%B3%B5%EC%A0%95%ED%8C%A9%20%EB%AC%B8%EC%9D%98%5D%20%ED%9A%8C%EC%82%AC%EB%AA%85%20/%20%EC%9E%91%EC%97%85%EB%AA%85&amp;body=%ED%9A%8C%EC%82%AC%C2%B7%EB%8B%B4%EB%8B%B9%EC%9E%90%3A%0D%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A%0D%0A1.%20%EC%9E%91%EC%97%85%20%EB%8C%80%EC%83%81%28%EB%B6%80%ED%92%88%C2%B7%EC%9C%84%EC%B9%98%C2%B7%EC%88%98%EB%9F%89%29%3A%0D%0A2.%20%EC%9E%91%EC%97%85%20%EB%B0%A9%EC%8B%9D%28%EC%88%9C%EC%84%9C%C2%B7%EA%B3%B5%EA%B5%AC%C2%B7%EB%AA%A9%ED%91%9C%20%EC%8B%9C%EA%B0%84%29%3A%0D%0A3.%20%EA%B2%80%EC%82%AC%20%EA%B8%B0%EC%A4%80%28%EC%B9%98%EC%88%98%C2%B7%ED%97%88%EC%9A%A9%20%EB%B2%94%EC%9C%84%29%3A%0D%0A4.%20%ED%98%84%EC%9E%AC%20%EC%84%A4%EB%B9%84%C2%B7%ED%86%B5%EC%8B%A0%3A%0D%0A5.%20%EC%8B%9C%ED%97%98%ED%95%A0%20PC%28Windows%20%EB%B2%84%EC%A0%84%29%3A%0D%0A6.%20%EC%8B%9C%ED%97%98%20%ED%9D%AC%EB%A7%9D%28%EC%9E%91%EC%97%85%20%EC%88%9C%EC%84%9C/%EC%A1%B0%EC%9E%91%20%ED%99%94%EB%A9%B4/%EA%B0%80%EC%83%81%20%EC%9E%A5%EB%B9%84%29%3A%0D%0A7.%20%ED%9D%AC%EB%A7%9D%20%EC%8B%9C%EA%B8%B0%28%EC%8B%9C%ED%97%98/%EB%8F%84%EC%9E%85%29%3A%0D%0A8.%20%EC%98%88%EC%83%81%20%EC%98%88%EC%82%B0%28%EC%84%A0%ED%83%9D%29%3A%0D%0A9.%20%EB%B9%84%EB%B0%80%EC%9C%A0%EC%A7%80%20%EA%B3%84%EC%95%BD%20%ED%95%84%EC%9A%94%20%EC%97%AC%EB%B6%80%3A%0D%0A%EC%B2%A8%EB%B6%80%3A%20%EB%B6%80%ED%92%88%20%EC%82%AC%EC%A7%84%20%EB%98%90%EB%8A%94%20%EB%8F%84%EB%A9%B4">양식으로 메일 쓰기</a><button class="btn line" type="button" data-copy="form">양식 복사</button></div>
+        <p class="small" id="copied" role="status"></p>
+        <p class="small">보내 주신 정보는 문의 답변과 시험 프로그램 전달에만 씁니다. 비밀유지 계약이 필요하면 도면과 사진은 계약 후에 보내 주세요.</p>
+      </div>
+    </div>
+    <div class="actions"><a class="btn line" href="assets/files/process_pack_brochure.pdf" download="공정팩_브로셔.pdf">브로셔 PDF (4MB)</a></div>
+    <p class="small">공정팩 개발 JLUPTEC · 도입 문의 에이치제이와이즈 (HJwise)</p>
+  </div>
+</section>
+
 <section id="why" class="why" aria-labelledby="verse">
   <canvas class="terrain" aria-hidden="true"></canvas>
   <div class="wrap verse">
@@ -177,8 +212,7 @@
 
 <section id="together" class="closing">
   <div class="wrap">
-    <h2>공정을 보여 주세요</h2>
-    <p>역할에 맞는 방식으로 함께합니다. 도입 문의는 이메일로 받습니다.</p>
+    <h2>역할에 맞는 방식으로 함께합니다</h2>
     <ul class="channels">
       <li><a href="https://hjwise.github.io/mcc_desk_direct/"><b>직접 도입</b><span>제조기술팀·연구소</span></a></li>
       <li><a href="https://hjwise.github.io/mcc_desk_partner/"><b>솔루션 파트너</b><span>자동화·장비 공급</span></a></li>
@@ -186,17 +220,13 @@
       <li><a href="https://hjwise.github.io/mcc_desk_devkit/"><b>SW 플랫폼</b><span>개발 파트너</span></a></li>
       <li><a href="https://hjwise.github.io/mcc_desk_service/"><b>서비스</b><span>렌털·유지보수</span></a></li>
     </ul>
-    <div class="contact" id="contact">
-      <p>에이치제이와이즈 (HJwise) 도입 문의</p>
-      <a class="mail" href="mailto:hongjinwise@gmail.com?subject=mcc_desk%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">hongjinwise@gmail.com</a>
-    </div>
-    <div class="actions"><a class="btn main" href="mailto:hongjinwise@gmail.com?subject=mcc_desk%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">이메일로 도입 문의</a><a class="btn line" href="#top">처음으로</a></div>
     <p class="prep">🚧 서비스·상품 준비 중입니다. 오픈 시 스펙 및 서비스 내용은 변경될 수 있습니다. 아래 수치·사양은 모두 예시입니다.</p>
   </div>
 </section>
 </main>
-<footer><div class="wrap">에이치제이와이즈 (HJwise) | mcc_desk | 도입 문의 <a href="mailto:hongjinwise@gmail.com?subject=mcc_desk%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">hongjinwise@gmail.com</a></div></footer>
+<footer><div class="wrap">공정팩 개발 JLUPTEC | 도입 문의 에이치제이와이즈 (HJwise) <a href="index.html#contact">hongjinwise@gmail.com</a></div></footer>
 <script src="assets/js/mcc.js"></script>
 <script src="assets/js/mcc2.js"></script>
+<script src="assets/js/pack.js"></script>
 </body>
 </html>
